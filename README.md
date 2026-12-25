@@ -11,12 +11,11 @@
 
 本项目面向文本编辑质量，不承诺降低任何 AIGC 检测分数，也不保证通过学校、期刊或第三方检测。请按所在机构规定使用 AI，并由作者核对最终文本。
 
-## 安装
+## 安装与调用
 
-1. 下载仓库 ZIP 并解压，或在 WorkBuddy 的「专家·技能·连接器」→「技能」→「添加技能」中上传本仓库。
-2. 导入后可尝试通过 `/humanizer-zh-academic-workbuddy` 调用，或直接要求润色中文学术文本。
+在 WorkBuddy 5.13.1 中，打开「专家·技能·连接器」→「技能」→「添加技能」→「上传技能」。上传包含 `SKILL.md` 的技能文件夹，或点击「选择 ZIP 文件」上传技能包。WorkBuddy 的导入窗口要求 ZIP 或文件夹中包含 `SKILL.md`，且该文件顶部包含 YAML 格式的技能名称与描述。
 
-WorkBuddy 的导入与触发方式可能随版本变化。本仓库目前尚未在 WorkBuddy 中成功完成自定义 Skill 导入验证；如导入失败，请检查应用要求的 ZIP 目录结构或 Skill 格式。
+技能 ID 为 `humanizer-zh-academic-workbuddy`。导入后可在新任务中尝试输入 `/humanizer-zh-academic-workbuddy` 调用，也可以直接要求润色中文学术文本。
 
 ## 来源与许可证
 
