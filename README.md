@@ -1,6 +1,6 @@
-# Humanizer ZH Academic for WorkBuddy
+# Humanizer ZH Academic
 
-这是基于 [redbaronyyyyy-eng/humanizer-zh-academic](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) 改写的中文学术文本编辑 Skill，尝试适配腾讯 WorkBuddy、豆包工作及兼容 `SKILL.md` 格式的 Agent。
+这是基于 [redbaronyyyyy-eng/humanizer-zh-academic](https://github.com/redbaronyyyyy-eng/humanizer-zh-academic) 改写的中文学术文本编辑 Skill，适配腾讯 WorkBuddy、豆包工作及兼容 `SKILL.md` 格式的 Agent。
 
 ## 功能
 
